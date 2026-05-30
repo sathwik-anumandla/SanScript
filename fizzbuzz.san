@@ -1,0 +1,23 @@
+// fizzbuzz.san — the classic algorithm
+// shows: while loop, if/else, modulo
+
+chara i = 1;
+
+yavat (i <= 20) {
+
+    yadi (i % 15 == 0) {
+        vada "FizzBuzz";
+    } anyatha {
+        yadi (i % 3 == 0) {
+            vada "Fizz";
+        } anyatha {
+            yadi (i % 5 == 0) {
+                vada "Buzz";
+            } anyatha {
+                vada i;
+            }
+        }
+    }
+
+    i = i + 1;
+}

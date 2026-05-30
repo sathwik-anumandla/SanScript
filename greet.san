@@ -1,0 +1,17 @@
+// greet.san — personalized greeting
+// shows: variables, strings, built-ins, if/else
+
+vada "What is your name?";
+chara naam = padha();
+
+vada "How old are you?";
+chara vayah = anka(padha());
+
+vada "Namaste, " + naam + "!";
+vada "You have " + vakya(100 - vayah) + " years until 100.";
+
+yadi (sankhya(naam) > 8) {
+    vada "That's a long name!";
+} anyatha {
+    vada "Short and sweet name.";
+}

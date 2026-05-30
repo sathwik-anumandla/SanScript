@@ -1,0 +1,32 @@
+// fibonacci.san — recursive functions
+// shows: karma, prati, recursion, loops
+
+karma fibonacci(n) {
+    yadi (n <= 1) {
+        prati n;
+    }
+    prati fibonacci(n - 1) + fibonacci(n - 2);
+}
+
+karma factorial(n) {
+    yadi (n <= 1) {
+        prati 1;
+    }
+    prati n * factorial(n - 1);
+}
+
+// print first 10 Fibonacci numbers
+vada "--- Fibonacci ---";
+chara i = 0;
+yavat (i < 10) {
+    vada fibonacci(i);
+    i = i + 1;
+}
+
+// print factorials 1 through 7
+vada "--- Factorial ---";
+chara j = 1;
+yavat (j <= 7) {
+    vada vakya(j) + "! = " + vakya(factorial(j));
+    j = j + 1;
+}

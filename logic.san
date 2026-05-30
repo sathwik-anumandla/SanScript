@@ -1,0 +1,20 @@
+// logic.san — ca (and), va (or), na (not)
+
+chara isLoggedIn = satya;
+chara isBanned   = mithya;
+chara isAdmin    = satya;
+
+yadi (isLoggedIn ca (na isBanned)) {
+    vada "Access granted.";
+}
+
+yadi (isAdmin va isLoggedIn) {
+    vada "Can view dashboard.";
+}
+
+chara age = 20;
+yadi (age >= 18 ca age <= 60) {
+    vada "Eligible to apply.";
+} anyatha {
+    vada "Not eligible.";
+}
